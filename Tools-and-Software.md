@@ -1,0 +1,1 @@
+We used a wide variety of tools and software to help us effectively complete this project throughout the course of the 10 week term. Here is a list of all the tools and software used and how/why we used them:

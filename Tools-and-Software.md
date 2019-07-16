@@ -1,5 +1,19 @@
 We used a wide variety of tools and software to help us effectively complete this project throughout the course of the 10 week term. Here is a list of all the tools and software used and how/why we used them:
 
+# Languages and Packages
+
+### C#
+Used for back end and front end development
+
+### JSON
+Used to save session id's and player IP information
+
+### NancyFx
+Lightweight web server
+
+### JSON.NET
+Handles JSON files
+
 # Communication
 
 ### Discord

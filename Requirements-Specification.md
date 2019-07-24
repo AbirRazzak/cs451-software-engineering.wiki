@@ -178,7 +178,7 @@ The main display of the computer shall be of the checkers board and the moves of
 
 	5.1.11 Along the top of the board should be a letter corresponding to each column of the board, A through H. Along the left side of the board should be a number corresponding to each row of the board, 1-8. See Figure 1 below. Priority Two.
 
-![image alt text](image_0.png)
+![checkers board placement](https://i.imgur.com/lVVav9b.png)
 
 **Figure 1:** The layout of the board with a labeled grid
 
